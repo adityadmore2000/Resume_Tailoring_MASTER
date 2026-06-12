@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Node / Next.js (guards against accidental root-level leakage)
+node_modules/
+.next/
+out/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# LaTeX compilation artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+generated_resumes/
+
+# Data directories
+data/uploads/
+data/vector_store/
+data/experience_bank/*
+!data/experience_bank/banks_registry.json
+outputs/*
+!outputs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/
+
+# Package lock (not tracked at umbrella level)
+package-lock.json

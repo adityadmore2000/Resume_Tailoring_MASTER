@@ -1,0 +1,6 @@
+[submodule "resume-tailor-backend"]
+	path = resume-tailor-backend
+	url = git@github-adi:adityadmore2000/Resume_tailoring_workflow.git
+[submodule "resume-tailor-frontend"]
+	path = resume-tailor-frontend
+	url = git@github-adi:adityadmore2000/Resume_tailoring_workflow_Frontend.git
